@@ -1,0 +1,30 @@
+{
+  "name": "@thinkreed/pi-openviking",
+  "version": "1.0.0",
+  "description": "OpenViking 长期记忆系统集成 - 提供语义检索和记忆存储能力",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": {
+    "name": "Reed",
+    "email": "thinkreed2017@outlook.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-extension",
+    "memory",
+    "semantic-search",
+    "long-term-memory",
+    "openviking"
+  ],
+  "pi": {
+    "extensions": ["dist/index.js"]
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@mariozechner/pi-coding-agent": "workspace:*"
+  }
+}
